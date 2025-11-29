@@ -1,12 +1,23 @@
-<p align="center"><a href="https://github.com/cybersecurity-dev/awesome-csharp-programming-language">
-  <img width="10%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/CSharp.svg" />
-</a></p>
+<div align="center">
+    <p align="center">
+        <a href="https://github.com/cybersecurity-dev/awesome-csharp-programming-language">
+          <img width="8%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/CSharp.svg" />
+        </a>
+    </p>
 
-# [C#](https://dotnet.microsoft.com/en-us/languages/csharp) [Development](https://dotnet.microsoft.com/en-us/learn/csharp) [Toolkit](https://github.com/cybersecurity-dev/awesome-csharp-programming-language)
+# [C#](https://dotnet.microsoft.com/en-us/languages/csharp) Development Toolkit
+</div>
+
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/cybersecurity-dev/Bash-Toolkit?tab=readme-ov-file#programming-language)
 [![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/cybersecurity-dev/PowerShell-Toolkit?tab=readme-ov-file#programming-language)
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]()
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)]()
+
+## 📖 Contents
+- [Install Steps](#install-steps)
+- [My Awesome Lists](#my-awesome-lists)
+- [Contributing](#contributing)
+- [Contributors](#contributors)
 
 ## Install Steps
 
@@ -51,7 +62,7 @@ sudo pacman -Syu
  </details>
 
 
-## HelloWorld Project
+### HelloWorld Project
 ```bash
 dotnet new console -lang C# -o HelloWorld && \
 cd ./HelloWorld && \
