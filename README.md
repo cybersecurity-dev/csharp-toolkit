@@ -69,6 +69,19 @@ cd ./HelloWorld && \
 dotnet run
 ```
 
+### HelloWorld GUI Project with [Avalonia UI: The Cross-Platform .NET UI Framework](https://avaloniaui.net/)
+Install Avalonia
+```bash
+dotnet new install Avalonia.Templates
+```
+than
+
+```bash
+dotnet new avalonia.app -lang C# -o helloWorldGUI_wAvalonia && \
+cd ./helloWorldGUI_wAvalonia && \
+dotnet run
+```
+
 
 ##
 
