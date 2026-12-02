@@ -13,6 +13,42 @@
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]()
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)]()
 
+```mermaid
+timeline
+    title Evolution of C#
+
+    1999 : Development begins
+    2000 : C# publicly announced
+    2002 : C# 1.0
+         : Core object-oriented features
+    2005 : C# 2.0
+         : Generics
+    2007 : C# 3.0
+         : LINQ and lambda expressions
+    2010 : C# 4.0
+         : Dynamic binding
+    2012 : C# 5.0
+         : Async and await
+    2015 : C# 6.0
+         : String interpolation
+    2017 : C# 7.0
+         : Tuples and pattern matching
+    2019 : C# 8.0
+         : Nullable reference types
+    2020 : C# 9.0
+         : Records
+    2021 : C# 10
+         : Global using directives
+    2022 : C# 11
+         : Required members
+    2023 : C# 12
+         : Primary constructors
+    2024 : C# 13
+         : Params collections
+    2025 : C# 14
+         : Extension members
+```
+
 ## 📖 Contents
 - [Install Steps](#install-steps)
 - [My Awesome Lists](#my-awesome-lists)
